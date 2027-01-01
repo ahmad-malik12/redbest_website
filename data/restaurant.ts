@@ -26,7 +26,7 @@ const standardHours: OpeningPeriod[] = [
 ];
 
 export const restaurant = {
-  name: "Red Best Pizza",
+  name: "Red Best Restaurant",
   /** Short name used in the navbar. */
   shortName: "Red Best",
   locality: "Clondalkin Village, Dublin 22",
@@ -52,7 +52,7 @@ export const restaurant = {
   },
 
   /** Placeholder: replace with the real address. */
-  email: "info@redbestpizza.example",
+  email: "info@redbestrestaurant.example",
 
   currency: "EUR",
   locale: "en-IE",
@@ -74,7 +74,7 @@ export const restaurant = {
 
   /** `**text**` is rendered bold. */
   about: [
-    "**Red Best Pizza** brings bold flavours and generous portions to **Unit 2, Main Street, Clondalkin, Dublin 22**. Known for hand-stretched pizzas, juicy burgers and loaded kebabs alongside a full desi kitchen serving biryanis, karahis, rich curries and fresh tandoori naan, we offer a delicious experience whether you’re dining in, collecting on your way home, or enjoying delivery at home. Our menu brings together takeaway favourites and South Asian cooking, made with fresh ingredients and real spice.",
+    "**Red Best Restaurant** brings bold flavours and generous portions to **Unit 2, Main Street, Clondalkin, Dublin 22**. Known for hand-stretched pizzas, juicy burgers and loaded kebabs alongside a full desi kitchen serving biryanis, karahis, rich curries and fresh tandoori naan, we offer a delicious experience whether you’re dining in, collecting on your way home, or enjoying delivery at home. Our menu brings together takeaway favourites and South Asian cooking, made with fresh ingredients and real spice.",
     "Located in the heart of Clondalkin Village, Red Best is a favourite among families, friends, and late-night food lovers looking for everything from a 16” pepperoni pizza to chicken karahi and lamb biryani. With quick collection, reliable delivery and a welcoming dine-in, we make it easy to enjoy great food your way.",
   ],
 
