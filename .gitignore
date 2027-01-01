@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# UI reference screenshots (kept locally, not published)
+/reference/*.png
+/reference/order/
+/image.png

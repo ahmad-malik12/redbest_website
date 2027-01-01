@@ -85,7 +85,7 @@ const MERGE_INTO: Record<string, string> = {
 /** Branding: "Zouq" in any copied text becomes "Red Best". */
 const rebrand = (s: string) => s.replace(/Zouq/g, "Red Best").replace(/ZOUQ/g, "RED BEST");
 /** Which source comes first in the final menu. */
-const ORDER: Array<"redbest" | "zouq"> = ["redbest", "zouq"];
+const ORDER: Array<"redbest" | "zouq"> = ["zouq", "redbest"]; // desi dishes first, then fast food
 
 // ---- Raw types -------------------------------------------------------------
 type RawOption = { option_id: number; option_name: string; price: string; variations: RawGroup[] };

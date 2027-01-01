@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { restaurant } from "@/data/restaurant";
-import { PhoneIcon } from "@/components/ui/icons";
 import Reveal from "./Reveal";
 
 export default function Hero() {
-  const { hero, images, appLinks, phone } = restaurant;
+  const { hero, images, appLinks } = restaurant;
   return (
     <section
       id="hero"
@@ -46,15 +45,8 @@ export default function Hero() {
         <Reveal delay={300} className="mt-12">
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link href="/order" className="zq-order-btn">
-              Order Online
-            </Link>
-            <a
-              href={`tel:${phone.tel}`}
-              className="inline-flex items-center gap-2 rounded-[15px] border-2 border-white/80 px-5 py-2 font-bold text-white transition-colors hover:bg-white hover:text-zq-order"
-            >
-              <PhoneIcon size={22} />
               Call to Order
-            </a>
+            </Link>
           </div>
           <div className="mt-6 flex justify-center">
             <a href={appLinks.ios} aria-label="Download on the App Store">

@@ -100,7 +100,7 @@ export default function Navbar() {
               ))}
               <li className="pt-1 lg:flex lg:items-center lg:pt-0">
                 <Link href="/order" className="zq-order-btn">
-                  Order Online
+                  Call to Order
                 </Link>
               </li>
             </ul>
