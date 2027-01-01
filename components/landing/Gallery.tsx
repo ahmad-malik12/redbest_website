@@ -10,9 +10,9 @@ import Lightbox from "./Lightbox";
 /** Alt text for /public/images/gallery/1.jpg … 8.jpg, in order. */
 const ALTS = [
   "Pepperoni pizza",
-  "Cheese pizza",
-  "Pizza topped with chips, salad and sauces",
-  "Calzone",
+  "Chicken in a rich tomato curry, garnished with ginger and coriander",
+  "Lamb curry with naan, dips and a sizzling grill platter",
+  "Chicken tikka skewers on rice with salad and chilli sauce",
   "Chicken curry in a karahi",
   "Chicken biryani",
   "Biryani and saag",
